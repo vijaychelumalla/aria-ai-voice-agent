@@ -21,7 +21,7 @@ import ControlPanel from "./components/ControlPanel";
 import CallHistory from "./components/CallHistory";
 import HumanSupport from "./components/HumanSupport";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://aria-backend-lsq9.onrender.com/api";
 
 function App() {
   const [dashboard, setDashboard] = useState(null);

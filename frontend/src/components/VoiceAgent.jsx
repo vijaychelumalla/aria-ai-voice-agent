@@ -779,7 +779,7 @@ export default function VoiceAgent() {
       setCallStatus("Connecting");
 
       const response = await fetch(
-        "http://localhost:5000/api/livekit/token"
+        "https://aria-backend-lsq9.onrender.com/api/livekit/token"
       );
 
       const data = await response.json();

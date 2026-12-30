@@ -3,7 +3,7 @@ import { useEffect, useState } from "react";
 import axios from "axios";
 import "./CallHistory.css";
 
-const API_URL = "http://localhost:5000/api";
+const API_URL = "https://aria-backend-lsq9.onrender.com/api";
 
 function CallHistory() {
   const [calls, setCalls] = useState([]);
