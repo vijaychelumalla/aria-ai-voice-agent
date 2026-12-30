@@ -7,6 +7,7 @@ import {
   useVoiceAssistant,
 } from "@livekit/components-react";
 import "@livekit/components-styles";
+import "./VoiceAgentScroll.css";
 
 function CallControls({ onEndCall }) {
   const { localParticipant } = useLocalParticipant();
